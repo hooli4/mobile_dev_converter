@@ -76,6 +76,7 @@ class ConverterDatabase {
       {'id': 3, 'name': 'миля', 'short_name': 'миля', 'to_SI': '*1609.344', 'from_SI': '/1609.344'},
       {'id': 4, 'name': 'сантиметр', 'short_name': 'см', 'to_SI': '/100', 'from_SI': '*100'},
       {'id': 5, 'name': 'миллиметр', 'short_name': 'мм', 'to_SI': '/1000', 'from_SI': '*1000'},
+      {'id': 27, 'name': 'дюйм', 'short_name': 'дюйм', 'to_SI': '/39.3701', 'from_SI': '*39.3701'},
 
       {'id': 6, 'name': 'джоуль', 'short_name': 'дж', 'to_SI': '*1', 'from_SI': '/1'},
       {'id': 7, 'name': 'калорий', 'short_name': 'кал', 'to_SI': '*4.1868', 'from_SI': '/4.1868'},
@@ -113,6 +114,7 @@ class ConverterDatabase {
       {'id_unit': 5, 'id_measure': 3},
       {'id_unit': 5, 'id_measure': 4},
       {'id_unit': 5, 'id_measure': 5},
+      {'id_unit': 5, 'id_measure': 27},
 
       {'id_unit': 2, 'id_measure': 6},
       {'id_unit': 2, 'id_measure': 7},

@@ -5,12 +5,11 @@ import 'database/database.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Инициализация БД при запуске приложения
   try {
     await ConverterDatabase.database;
-    print('✅ База данных успешно инициализирована');
+    print('База данных успешно инициализирована');
   } catch (e) {
-    print('❌ Ошибка инициализации БД: $e');
+    print('Ошибка инициализации БД: $e');
   }
 
   runApp(MyApp());
